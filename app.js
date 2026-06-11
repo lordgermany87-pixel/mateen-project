@@ -63,6 +63,8 @@ app.post('/login', async (req, res) => {
   res.json({ message: 'You are logged in successfully', token });
 });
 
+console.log("Hello");
+
 app.listen(3003, () => {
   console.log('Server is running on port 3003');
 });
